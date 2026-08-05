@@ -1,11 +1,11 @@
-import './styles.css'
-import iconUrl from '../images/icon.png'
+import iconUrl from "../images/icon.png";
+import "./styles.css";
 
-const javascriptLogo = iconUrl
+const javascriptLogo = iconUrl;
 
 function SidebarApp() {
-  const root = document.getElementById('root')
-  if (!root) return
+  const root = document.getElementById("root");
+  if (!root) return;
 
   root.innerHTML = `
     <div class="sidebar_app">
@@ -24,7 +24,7 @@ function SidebarApp() {
         .
       </p>
     </div>
-  `
+  `;
 }
 
-SidebarApp()
+SidebarApp();
