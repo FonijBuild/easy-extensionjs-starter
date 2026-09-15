@@ -1,12 +1,15 @@
 <div align="center">
 
-# Easy Starter Browser Extension
+# Easy Browser Extension Starter
 
-**A cross-browser Extension.js foundation for Chrome, Edge, and Firefox extensions using React and TypeScript.**
+**A production-capable React and TypeScript foundation for cross-browser extensions.**
 
-[![Use this template](https://img.shields.io/badge/Use%20this%20template-2ea44f?logo=github&logoColor=white)](https://github.com/easy-starter/easy-starter-browser-extension/generate) [![CI](https://github.com/easy-starter/easy-starter-browser-extension/actions/workflows/ci.yml/badge.svg)](https://github.com/easy-starter/easy-starter-browser-extension/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) ![Status: foundation](https://img.shields.io/badge/status-foundation-orange) ![Extension.js](https://img.shields.io/badge/Extension.js-5B21B6) ![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![Cross-browser](https://img.shields.io/badge/Cross--browser-2ea44f)
+[![Use this template](https://img.shields.io/badge/use%20this%20template-2EA44F?logo=github&logoColor=white)](https://github.com/FonijBuild/easy-browser-extension-starter/generate)
+[![License: MIT](https://img.shields.io/badge/license-MIT-yellow.svg)](LICENSE)
+![Status: Foundation](https://img.shields.io/badge/status-foundation-F59E0B)
+![Extension.js](https://img.shields.io/badge/Extension.js-0971FE) ![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![Cross-browser](https://img.shields.io/badge/cross--browser-Chrome%20%7C%20Edge%20%7C%20Firefox-2EA44F)
 
-[فارسی](README.fa.md) · [Documentation](https://github.com/easy-starter/easy-starter-docs) · [Report an issue](https://github.com/easy-starter/easy-starter-browser-extension/issues/new/choose)
+[Documentation](https://github.com/FonijBuild/fonij-docs) · [Discussions](https://github.com/orgs/FonijBuild/discussions) · [Issues](https://github.com/FonijBuild/easy-browser-extension-starter/issues)
 
 </div>
 
@@ -15,107 +18,49 @@
 > [!IMPORTANT]
 > This repository is currently in the **foundation stage**. Do not treat it as production-ready until the first stable release.
 
-## What it solves
-
-Provides one architecture and build workflow for browser-specific surfaces, permissions, messaging, storage, testing, and store-ready packages.
-
-## Use this template for
+## Best for
 
 - Popup, options, side-panel, and new-tab extensions
 - Content-script page enhancements
 - Productivity and AI assistant extensions
-- Chrome, Edge, and Firefox releases from one project
+- Chrome, Edge, and Firefox releases from one codebase
 
-**Not intended for:** Ordinary websites or extensions that require unrelated native applications.
+**Not for:** Ordinary websites or products that do not need browser-extension APIs.
 
 ## Baseline
 
 - Extension.js, React, and TypeScript
 - Background, content, popup, options, and shared boundaries
 - Permission-minimization and secure messaging conventions
-- Browser-specific development and packaging commands
-- Tests, CI, release, and store-submission checklists
-
-Detailed architecture, conventions, deployment profiles, and extension guides belong in [`docs/`](docs/). Feature work starts from [`specs/`](specs/), and agent rules live in [`AGENTS.md`](AGENTS.md).
+- Browser-specific development and production packaging
+- Testing, CI, agent rules, specs, and release guidance
 
 ## Quick start
 
-1. Click **Use this template** or run:
-
-   ```bash
-   gh repo create my-project --template easy-starter/easy-starter-browser-extension --private --clone
-   cd my-project
-   ```
-
-2. Set the project name, package metadata, and environment values.
-3. Start the project:
-
-   ```bash
-   cp .env.example .env.local
-   make setup
-   make dev
-   make check
-   ```
-
-4. Write the first feature specification under `specs/`.
-5. Implement the feature and keep `make check` green.
-
-## Working agreement
-
-- Read `AGENTS.md` and the relevant specification before changing code.
-- Reuse existing patterns before adding abstractions or dependencies.
-- Never commit credentials or production data.
-- Run the repository quality checks before opening a pull request.
-- Record architecture-changing decisions in `docs/decisions/`.
-
-## Documentation
-
-Start with `docs/getting-started.md`. Broader AI-first development guidance is maintained in [Easy Starter Docs](https://github.com/easy-starter/easy-starter-docs).
-
-## Contributing and support
-
-See [`CONTRIBUTING.md`](CONTRIBUTING.md) for contribution rules and [`SUPPORT.md`](SUPPORT.md) for help. Security issues must follow [`SECURITY.md`](SECURITY.md).
-
-## License
-
-Released under the [MIT License](LICENSE).
-
-<a href="https://extension.js.org" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Powered%20by%20%7C%20Extension.js-0971fe" alt="Powered by Extension.js" align="right" /></a>
-
-<!-- > JavaScript-based extension with a sidebar panel. Adds a sidebar with a simple page.
-
-
-![screenshot](./public/screenshot.png)
-## Commands
-
-### dev
-
-Run the extension in development mode. Target a browser with `--browser`:
+Preferred:
 
 ```bash
-npm run dev
-npm run dev -- --browser=firefox
-npm run dev -- --browser=edge
+fonij create my-product
 ```
 
-### build
-
-Build for production. Convenience scripts target each browser:
+Direct template use:
 
 ```bash
-npm run build           # Chrome (default)
-npm run build:firefox
-npm run build:edge
+gh repo create my-product --template FonijBuild/easy-browser-extension-starter --private --clone
+cd my-product
+cp .env.example .env.local
+pnpm install
+pnpm dev
 ```
 
-### preview
+## Project contract
 
-Preview the production build in the browser:
+- `.fonij/starter.json` describes this foundation to Fonij.
+- `AGENTS.md` defines repository rules for AI coding agents.
+- `specs/` contains implementation-ready feature specifications.
+- `docs/` contains architecture and repository-specific guidance.
+- Keep quality checks green before merging changes.
 
-```bash
-npm run preview
-```
+## Contributing
 
-## Learn more
-
-[Extension.js docs](https://extension.js.org). -->
+Read [`CONTRIBUTING.md`](CONTRIBUTING.md) before contributing. Security issues must follow [`SECURITY.md`](SECURITY.md).
